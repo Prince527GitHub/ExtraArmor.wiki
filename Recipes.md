@@ -11,7 +11,7 @@
 ![EmsAxe](https://i.imgur.com/Axhj50F.png)
 ![EmsShovel](https://i.imgur.com/D5SosQJ.png)
 ![EmsHoe](https://i.imgur.com/adrl0eq.png)
-## Copper
+## Copper :
 ![CopperBlockToIngot](https://i.imgur.com/xVpQryY.png)
 ![CopperBlock](https://i.imgur.com/Tv7abW0.png)
 ![CopperHelmet](https://i.imgur.com/Hy2rB8F.png)
