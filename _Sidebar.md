@@ -1,1 +1,1 @@
-## Welcome to the EXA Wiki
+## Current version: Beta 2.0
