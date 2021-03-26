@@ -43,11 +43,14 @@
 ![NetheriteShovel](https://i.imgur.com/Ivvjd8i.png)
 ![NetheriteHoe](https://i.imgur.com/vHjWdwM.png)
 ## Quartz
+### Quartz Other
 ![QStick](https://i.imgur.com/fFADqnS.png)
+### Quartz Armor
 ![QHelmet](https://i.imgur.com/CmVTrFi.png)
 ![QChestPlate](https://i.imgur.com/ipB6Mb2.png)
 ![QLeggs](https://i.imgur.com/zJLZsQq.png)
 ![QBoots](https://i.imgur.com/0Tv82ga.png)
+### Quartz Tools
 ![QSword](https://i.imgur.com/dNEWlGk.png)
 ![QAxe](https://i.imgur.com/jfmcsyx.png)
 ![QPickaxe](https://i.imgur.com/ciegyip.png)
