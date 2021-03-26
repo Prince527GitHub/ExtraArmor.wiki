@@ -77,3 +77,5 @@
 ![RedstoneChestPlate](https://i.imgur.com/Bnytno6.png)
 ![RedstoneLeggs](https://i.imgur.com/SAPg0IU.png)
 ![RedstoneBoots](https://i.imgur.com/5oV4TbA.png)
+## Wood
+https://i.imgur.com/oueVl2L.png
