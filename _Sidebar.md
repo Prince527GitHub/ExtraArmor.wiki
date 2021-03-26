@@ -1,1 +1,1 @@
-Test
+# Welcome to the EXA Wiki
