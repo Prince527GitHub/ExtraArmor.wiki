@@ -13,7 +13,8 @@
 ![EmsShovel](https://i.imgur.com/D5SosQJ.png)
 ![EmsHoe](https://i.imgur.com/adrl0eq.png)
 ## Copper
-### Copper Block
+### Copper Other
+![CopperSmelt](https://i.imgur.com/SIxmqzW.png)
 ![CopperBlockToIngot](https://i.imgur.com/xVpQryY.png)
 ![CopperBlock](https://i.imgur.com/Tv7abW0.png)
 ### Copper Armor
@@ -58,7 +59,8 @@
 ![QShovel](https://i.imgur.com/ka8muYq.png)
 ![QHoe](https://i.imgur.com/GKAqr0q.png)
 ## Ruby
-### Ruby Block
+### Ruby Other
+![RubySmelting](https://i.imgur.com/erXMG8O.png)
 ![RubyBlock](https://i.imgur.com/ksH5Kmv.png)
 ![RubyToIngot](https://i.imgur.com/fjIyv89.png)
 ### Ruby Armor
