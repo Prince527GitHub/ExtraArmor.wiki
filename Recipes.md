@@ -27,7 +27,7 @@
 ![CopperShovel](https://i.imgur.com/CBM306X.png)
 ![CopperHoe](https://i.imgur.com/lQQRO1X.png)
 ## Netherite
-### Netherite Block/Scrap
+### Netherite Other
 ![SmeltAncient](https://i.imgur.com/aUpXEFD.png)
 ![NetherScraps](https://i.imgur.com/9dsaLT3.png)
 ![NetheriteBlock](https://i.imgur.com/rgcX7D6.png)
