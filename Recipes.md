@@ -103,3 +103,8 @@
 ![AChestPlate](https://i.imgur.com/v6dzpqe.png)
 ![ALeggs](https://i.imgur.com/Zy2OAQf.png)
 ![ABoots](https://i.imgur.com/c2cFQPx.png)
+### Dark Oak
+![DOHelmet](https://i.imgur.com/TyyF0gb.png)
+![DOChestPlate](https://i.imgur.com/xryklQB.png)
+![DOLeggs](https://i.imgur.com/q0x5NTj.png)
+![DOBoots](https://i.imgur.com/EUck3tl.png)
