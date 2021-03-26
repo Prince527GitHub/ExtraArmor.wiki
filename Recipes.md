@@ -81,6 +81,7 @@
 ![RedstoneLeggs](https://i.imgur.com/SAPg0IU.png)
 ![RedstoneBoots](https://i.imgur.com/5oV4TbA.png)
 ## Wood
+Can smelt in furnace.
 ### Oak Armor
 ![OakHelmet](https://i.imgur.com/K97641g.png)
 ![OakChestPlate](https://i.imgur.com/HUXaZqM.png)
@@ -112,7 +113,7 @@
 ![DOLeggs](https://i.imgur.com/q0x5NTj.png)
 ![DOBoots](https://i.imgur.com/EUck3tl.png)
 ## Coal
-Your can use coal or charcoal.
+Your can use coal or charcoal, an smelt in furnace.
 ### Coal Other
 ![CoalStick](https://i.imgur.com/ngchfWw.png)
 ### Coal Armor
