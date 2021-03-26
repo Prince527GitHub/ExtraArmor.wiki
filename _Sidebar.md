@@ -1,1 +1,1 @@
-# Welcome to the EXA Wiki
+## Welcome to the EXA Wiki
