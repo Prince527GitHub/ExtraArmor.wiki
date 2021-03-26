@@ -136,6 +136,10 @@ Your can use coal or charcoal.
 ![StoneChestPlate](https://i.imgur.com/gjL96jB.png)
 ![StoneLeggs](https://i.imgur.com/6KkVvmD.png)
 ![StoneBoots](https://i.imgur.com/rhanSdA.png)
+![StoneSmeltHelmet](https://i.imgur.com/MRWJaPe.png)
+![StoneSmeltChestPlate](https://i.imgur.com/zrvAGi7.png)
+![StoneSmeltLeggs](https://i.imgur.com/qJYn9h0.png)
+![StoneSmeltBoots](https://i.imgur.com/JZXocRK.png)
 ## Dirt
 ### Dirt Armor
 ![DirtHelmet](https://i.imgur.com/VHMz1gU.png)
