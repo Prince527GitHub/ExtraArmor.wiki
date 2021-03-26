@@ -30,10 +30,12 @@
 ![SmeltAncient](https://i.imgur.com/aUpXEFD.png)
 ![NetherScraps](https://i.imgur.com/9dsaLT3.png)
 ![NetheriteBlock](https://i.imgur.com/rgcX7D6.png)
+### Netherite Armor
 ![NetheriteHelmet](https://i.imgur.com/C46nZ4j.png)
 ![NetheriteChestPlate](https://i.imgur.com/wZQHw2J.png)
 ![NetheriteLeggs](https://i.imgur.com/4Wl85ic.png)
 ![NetheriteBoots](https://i.imgur.com/jbWmhsZ.png)
+### Netherite Tools
 ![NetheriteSword](https://i.imgur.com/j2RyTsW.png)
 ![NetheritePickaxe](https://i.imgur.com/NWsrSlH.png)
 ![NetheriteAxe](https://i.imgur.com/N8lKn4b.png)
