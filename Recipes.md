@@ -88,8 +88,18 @@
 ![BChestPlate](https://i.imgur.com/DVNr9WY.png)
 ![BLeggs](https://i.imgur.com/rAFn4rc.png)
 ![BBoots](https://i.imgur.com/L7LZOZ9.png)
+### Jungle Armor
+![JungleHelmet](https://i.imgur.com/oueVl2L.png)
+![JungleChestPlate](https://i.imgur.com/SGteRnS.png)
+![JungleLegss](https://i.imgur.com/7gDekYq.png)
+![JungleBoots](https://i.imgur.com/mjfyBnA.png)
 ### Spruce Armor
-![SpruceHelmet](https://i.imgur.com/oueVl2L.png)
-![SpruceChestPlate](https://i.imgur.com/SGteRnS.png)
-![SpruceLegss](https://i.imgur.com/7gDekYq.png)
-![SpruceBoots](https://i.imgur.com/mjfyBnA.png)
+![SHelmet](https://i.imgur.com/6oPNqjZ.png)
+![SChestPlate](https://i.imgur.com/0FWxby0.png)
+![SLeggs](https://i.imgur.com/o16YBYh.png)
+![SBoots](https://i.imgur.com/4MQaMp8.png)
+### Acacia Armor
+![AHelmat](https://i.imgur.com/aK7vMZG.png)
+![AChestPlate](https://i.imgur.com/v6dzpqe.png)
+![ALeggs](https://i.imgur.com/Zy2OAQf.png)
+![ABoots](https://i.imgur.com/c2cFQPx.png)
