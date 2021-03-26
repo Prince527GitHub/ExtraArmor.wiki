@@ -71,3 +71,9 @@
 ![RubyAxe](https://i.imgur.com/Xol0aP3.png)
 ![RubyShovel](https://i.imgur.com/CcJlFYQ.png)
 ![RubyHoe](https://i.imgur.com/LduLsda.png)
+## Redstone
+### Redstone Armor
+![RedstoneHelmet](https://i.imgur.com/1EnFxVN.png)
+![RedstoneChestPlate](https://i.imgur.com/Bnytno6.png)
+![RedstoneLeggs](https://i.imgur.com/SAPg0IU.png)
+![RedstoneBoots](https://i.imgur.com/5oV4TbA.png)
