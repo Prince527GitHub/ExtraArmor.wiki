@@ -113,7 +113,7 @@ Can smelt in furnace.
 ![DOLeggs](https://i.imgur.com/q0x5NTj.png)
 ![DOBoots](https://i.imgur.com/EUck3tl.png)
 ## Coal
-Your can use coal or charcoal, an smelt in furnace.
+Can use coal or charcoal and can smelt in furnace.
 ### Coal Other
 ![CoalStick](https://i.imgur.com/ngchfWw.png)
 ### Coal Armor
