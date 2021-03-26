@@ -123,3 +123,27 @@ Your can use coal or charcoal.
 ![CoalAxe](https://i.imgur.com/vaaHEOX.png)
 ![CoalShovel](https://i.imgur.com/7Y8cOAU.png)
 ![CoalHoe](https://i.imgur.com/f7qSjJ0.png)
+## Cobblestone
+### Cobblestone Armor
+![CHelmet](https://i.imgur.com/Y2o7euv.png)
+![CChestPlate](https://i.imgur.com/TGyZoBn.png)
+![CLeggs](https://i.imgur.com/nJL1HNE.png)
+![CBoots](https://i.imgur.com/b5bz2e3.png)
+## Stone
+### Stone Armor
+![StoneHelmet](https://i.imgur.com/zjFdn1b.png)
+![StoneChestPlate](https://i.imgur.com/gjL96jB.png)
+![StoneLeggs](https://i.imgur.com/6KkVvmD.png)
+![StoneBoots](https://i.imgur.com/rhanSdA.png)
+## Dirt
+### Dirt Armor
+![DirtHelmet](https://i.imgur.com/VHMz1gU.png)
+![DirtChestPlate](https://i.imgur.com/gCjQhyB.png)
+![DirtLeggs](https://i.imgur.com/scMAokf.png)
+![DirtBoots](https://i.imgur.com/LNYmNie.png)
+## Brick
+### Brick Armor
+![BrickHelmet](https://i.imgur.com/iRUjSrf.png)
+![BrickChestplate](https://i.imgur.com/z3qaKMV.png)
+![BrickLeggs](https://i.imgur.com/PKGttBf.png)
+![BrickBoots](https://i.imgur.com/pO0GsXy.png)
