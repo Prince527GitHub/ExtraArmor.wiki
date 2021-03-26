@@ -147,3 +147,27 @@ Your can use coal or charcoal.
 ![BrickChestplate](https://i.imgur.com/z3qaKMV.png)
 ![BrickLeggs](https://i.imgur.com/PKGttBf.png)
 ![BrickBoots](https://i.imgur.com/pO0GsXy.png)
+## Bedrock
+### Bedrock Armor
+![BedrockHelmet](https://i.imgur.com/pIiGH7j.png)
+![BedrockChestPlate](https://i.imgur.com/N9Fg3Li.png)
+![BedrockLeggs](https://i.imgur.com/nj4MmDC.png)
+![BedrockBoots](https://i.imgur.com/VJwyByV.png)
+## Food
+### Letus Seeds
+![LetusSeeds](https://i.imgur.com/o0TjgLV.png)
+### Tomato Seeds
+![TomatoSeeds](https://i.imgur.com/HMENTus.png)
+### Burger
+![Burger](https://i.imgur.com/RrU43Mn.png)
+### Baguette
+![Baguette](https://i.imgur.com/IUVKFZb.png)
+## Music
+### RickRoll
+![RickRoll](https://i.imgur.com/ecQTAOA.png)
+## EnderOre
+### EnderOre Other
+![EnderOre](https://i.imgur.com/xelHRqp.png)
+## Dimensions
+### Mining Dimension
+![MiningDimension](https://i.imgur.com/ITxzLT0.png)
