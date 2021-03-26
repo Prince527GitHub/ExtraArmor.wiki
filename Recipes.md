@@ -57,12 +57,15 @@
 ![QShovel](https://i.imgur.com/ka8muYq.png)
 ![QHoe](https://i.imgur.com/GKAqr0q.png)
 ## Ruby
+### Ruby Block
 ![RubyBlock](https://i.imgur.com/ksH5Kmv.png)
 ![RubyToIngot](https://i.imgur.com/fjIyv89.png)
+### Ruby Armor
 ![RubyHelmet](https://i.imgur.com/Q4S4dhE.png)
 ![RubyChestPlate](https://i.imgur.com/sEybiPX.png)
 ![RubyLeggs](https://i.imgur.com/Jh4xvDW.png)
 ![RubyBoots](https://i.imgur.com/6KrY9qc.png)
+### Ruby Tools
 ![RubySword](https://i.imgur.com/ONH4tpC.png)
 ![RubyPickaxe](https://i.imgur.com/ws5NLga.png)
 ![RubyAxe](https://i.imgur.com/Xol0aP3.png)
