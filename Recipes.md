@@ -12,12 +12,15 @@
 ![EmsShovel](https://i.imgur.com/D5SosQJ.png)
 ![EmsHoe](https://i.imgur.com/adrl0eq.png)
 ## Copper :
+### Copper Block
 ![CopperBlockToIngot](https://i.imgur.com/xVpQryY.png)
 ![CopperBlock](https://i.imgur.com/Tv7abW0.png)
+### Copper Armor
 ![CopperHelmet](https://i.imgur.com/Hy2rB8F.png)
 ![CopperChestplate](https://i.imgur.com/kFQWj0r.png)
 ![CopperLeggs](https://i.imgur.com/ENRsxyL.png)
 ![CopperBoots](https://i.imgur.com/GQIThzX.png)
+### Copper Tools
 ![CopperSword](https://i.imgur.com/YtjVcQE.png)
 ![CopperPickaxe](https://i.imgur.com/WwpKKMu.png)
 ![CopperAxe](https://i.imgur.com/AOo6ygO.png)
