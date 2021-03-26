@@ -108,3 +108,18 @@
 ![DOChestPlate](https://i.imgur.com/xryklQB.png)
 ![DOLeggs](https://i.imgur.com/q0x5NTj.png)
 ![DOBoots](https://i.imgur.com/EUck3tl.png)
+## Coal
+Your can use coal or charcoal.
+### Coal Other
+![CoalStick](https://i.imgur.com/ngchfWw.png)
+### Coal Armor
+![CoalHelmet](https://i.imgur.com/dJzBQaF.png)
+![CoalChestPlate](https://i.imgur.com/qkzRbmL.png)
+![CoalLeggs](https://i.imgur.com/F2uLobG.png)
+![CoalBoots](https://i.imgur.com/bJq7Rej.png)
+### Coal Tools
+![CoalSword](https://i.imgur.com/0FOwDyx.png)
+![CoalPickaxe](https://i.imgur.com/bC7YVet.png)
+![CoalAxe](https://i.imgur.com/vaaHEOX.png)
+![CoalShovel](https://i.imgur.com/7Y8cOAU.png)
+![CoalHoe](https://i.imgur.com/f7qSjJ0.png)
