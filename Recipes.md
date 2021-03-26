@@ -78,7 +78,13 @@
 ![RedstoneLeggs](https://i.imgur.com/SAPg0IU.png)
 ![RedstoneBoots](https://i.imgur.com/5oV4TbA.png)
 ## Wood
+### Oak Armor
 ![OakHelmet](https://i.imgur.com/oueVl2L.png)
 ![OakChestPlate](https://i.imgur.com/SGteRnS.png)
 ![OakLegss](https://i.imgur.com/7gDekYq.png)
 ![OakBoots](https://i.imgur.com/mjfyBnA.png)
+### Birch Armor
+![BHelmet](https://i.imgur.com/7bJaZ1u.png)
+![BChestPlate](https://i.imgur.com/DVNr9WY.png)
+![BLeggs](https://i.imgur.com/rAFn4rc.png)
+![BBoots](https://i.imgur.com/L7LZOZ9.png)
