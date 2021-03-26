@@ -78,4 +78,7 @@
 ![RedstoneLeggs](https://i.imgur.com/SAPg0IU.png)
 ![RedstoneBoots](https://i.imgur.com/5oV4TbA.png)
 ## Wood
-https://i.imgur.com/oueVl2L.png
+![OakHelmet](https://i.imgur.com/oueVl2L.png)
+![OakChestPlate](https://i.imgur.com/SGteRnS.png)
+![OakLegss](https://i.imgur.com/7gDekYq.png)
+![OakBoots](https://i.imgur.com/mjfyBnA.png)
