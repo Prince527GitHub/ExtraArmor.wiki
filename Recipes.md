@@ -1,4 +1,5 @@
 # **EXA Recipes**
+[https://www.curseforge.com/minecraft/mc-mods/jei](For recipes in game use JEI.)
 ## Emerald
 ### Emerald Armor
 ![EmsHelmet](https://i.imgur.com/2uh9YHt.png)
