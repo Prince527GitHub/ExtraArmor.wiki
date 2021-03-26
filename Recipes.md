@@ -1,5 +1,5 @@
-# **EXA Recipes :**
-## Emerald
+# **EXA Recipes**
+## Emerald :
 ### Emerald Armor
 ![EmsHelmet](https://i.imgur.com/2uh9YHt.png)
 ![EmsChestPlate](https://i.imgur.com/2ECsY2J.png)
