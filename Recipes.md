@@ -1,5 +1,6 @@
 # **EXA Recipes**
-**Way be old**
+**The recipes may be old or not updated**
+
 **[For recipes in game use JEI.](https://www.curseforge.com/minecraft/mc-mods/jei)**
 ## Emerald
 ### Emerald Armor
