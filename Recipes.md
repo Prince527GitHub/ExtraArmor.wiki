@@ -30,7 +30,7 @@
 ![CopperAxe](https://i.imgur.com/AOo6ygO.png)
 ![CopperShovel](https://i.imgur.com/CBM306X.png)
 ![CopperHoe](https://i.imgur.com/lQQRO1X.png)
-## Netherite
+## Netherite (Removed in the 1.16.5 version)
 ### Netherite Other
 ![SmeltAncient](https://i.imgur.com/aUpXEFD.png)
 ![NetherScraps](https://i.imgur.com/9dsaLT3.png)
